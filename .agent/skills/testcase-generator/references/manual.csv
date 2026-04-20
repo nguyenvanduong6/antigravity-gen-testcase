@@ -1,11 +1,11 @@
 Main Category,Sub Category,Pre-conditions,Steps to Perform (include Data test),Expected Results
-Login screen,,,,
-Main ,Sub,- User on Login screen,"1. 
-2. ","At step 1:
+Feature/Screen,,,,
+Main ,Sub,- User on Login screen,"1. Step perfom action
+2. Step perfom verify","At step 1:
 - 
 At step 2:
 - "
 ...,,,,
-Register screen,,,,
+Feature/Screen,,,,
 ,,,,
 ,,,,

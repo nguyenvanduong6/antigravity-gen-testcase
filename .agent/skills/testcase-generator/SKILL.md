@@ -1,11 +1,11 @@
 ---
 name: testcase-generator
-description: Design a complete test strategy that identifies what to test, at which level (unit/integration/e2e), and why. This ensures efficient test coverage without redundancy while maintaining appropriate test boundaries.
+description: Design a complete test strategy that identifies what to test, at which level (unit/integration/e2e/regression), and why. This ensures efficient test coverage without redundancy while maintaining appropriate test boundaries.
 ---
 
 # Testcase Generator
 
-Design a complete test strategy that identifies what to test, at which level (unit/integration/e2e), and why. This ensures efficient test coverage without redundancy while maintaining appropriate test boundaries.
+Design a complete test strategy that identifies what to test, at which level (unit/integration/e2e/regression), and why. This ensures efficient test coverage without redundancy while maintaining appropriate test boundaries.
 
 ## When to use this skill
 
@@ -29,6 +29,7 @@ Quick rules:
 - **Unit**: Pure logic, algorithms, calculations
 - **Integration**: Component interactions, DB operations
 - **E2E**: Critical user journeys, compliance
+- **Regression**: Test cases that need to be run again after code changes
 
 ### 3. Assign Priorities
 
@@ -50,8 +51,8 @@ test_case:
   Main Category: 'Main Category'
   Sub Category: 'Sub Category'
   Pre-conditions: 'Prepare test data, what screen to open, setup, etc.'
-  Steps to Perform (include Data test): 'Steps to perform step 1, step 2, etc.'
-  Expected Results: 'Expected results for step 1, step 2, etc.'
+  Steps to Perform (include Data test): 'Steps to perform and step verification. step 1, step 2, etc.'
+  Expected Results: 'Expected results for the testing or verification steps'
 ```
 
 ### 5. Validate Coverage
